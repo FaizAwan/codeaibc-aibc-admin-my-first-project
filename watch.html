@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch - KidsTube</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="logo-icon">▶</span> KidsTube</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="videos.html">All Videos</a>
+      <a href="favorites.html">My Favorites <span class="badge" id="favCount">0</span></a>
+      <a href="about.html">About</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <section class="container watch-layout" id="watchArea">
+    <p class="loading">Loading video...</p>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> KidsTube. Made with ❤️ for little learners.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/watch-page.js"></script>
+</body>
+</html>

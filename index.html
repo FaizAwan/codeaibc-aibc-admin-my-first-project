@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KidsTube - Safe Fun Videos for Kids</title>
+  <meta name="description" content="A kid-friendly video website with learning, music, animals, and science videos." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">▶</span> KidsTube
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="videos.html">All Videos</a>
+      <a href="favorites.html">My Favorites <span class="badge" id="favCount">0</span></a>
+      <a href="about.html">About</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Learn, Laugh & Explore!</h1>
+      <p>Safe, fun and educational videos made for kids. Pick a topic and start watching.</p>
+      <a href="videos.html" class="btn btn-primary">Start Watching</a>
+    </div>
+    <div class="hero-emoji" aria-hidden="true">🐘🎵🚀🎨</div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Browse Categories</h2>
+    <div class="category-grid" id="categoryGrid"></div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Featured Videos</h2>
+    <div class="video-grid" id="featuredGrid"></div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> KidsTube. Made with ❤️ for little learners.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

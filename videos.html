@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Videos - KidsTube</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="logo-icon">▶</span> KidsTube</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="videos.html" class="active">All Videos</a>
+      <a href="favorites.html">My Favorites <span class="badge" id="favCount">0</span></a>
+      <a href="about.html">About</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <section class="container">
+    <h1 class="page-title">All Videos</h1>
+
+    <div class="toolbar">
+      <input type="search" id="searchInput" placeholder="Search videos..." aria-label="Search videos" />
+      <div class="filter-buttons" id="filterButtons"></div>
+    </div>
+
+    <p class="result-count" id="resultCount"></p>
+    <div class="video-grid" id="videoGrid"></div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> KidsTube. Made with ❤️ for little learners.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/videos-page.js"></script>
+</body>
+</html>

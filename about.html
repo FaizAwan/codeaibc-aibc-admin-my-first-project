@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - KidsTube</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="logo-icon">▶</span> KidsTube</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="videos.html">All Videos</a>
+      <a href="favorites.html">My Favorites <span class="badge" id="favCount">0</span></a>
+      <a href="about.html" class="active">About</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <section class="container about">
+    <h1 class="page-title">About KidsTube</h1>
+    <p>KidsTube is a friendly place where children can discover videos about animals, music, science, drawing and stories.
+       We choose content that is gentle, educational and age-appropriate.</p>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Safe Content</h3>
+        <p>Every video is picked for young viewers, and the site has no ads or comments.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📚</div>
+        <h3>Learning First</h3>
+        <p>Videos teach numbers, letters, nature and creativity in a fun way.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⭐</div>
+        <h3>Your Favorites</h3>
+        <p>Save your best videos so you can watch them again any time.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">For Parents</h2>
+    <p>Please watch with your child when possible. This website is a demo project: the video IDs in
+       <code>js/data.js</code> are examples, and you should replace them with videos you have checked and approved.</p>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> KidsTube. Made with ❤️ for little learners.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

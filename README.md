@@ -1,2 +1,5 @@
-# codeaibc-aibc-admin-my-first-project
-My first project by Super Admin
+# My first project
+
+Built by **Super Admin** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/aibc-admin/my-first-project/
